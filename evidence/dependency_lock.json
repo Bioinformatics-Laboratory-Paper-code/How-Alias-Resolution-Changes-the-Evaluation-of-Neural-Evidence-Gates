@@ -1,0 +1,8 @@
+{
+  "python": "3.14.4",
+  "numpy": "2.5.5",
+  "verify_requires": [
+    "numpy"
+  ],
+  "note": "verify.py uses only Python standard library + NumPy; no network/GPU/model calls; verification is CPU-only on frozen scores."
+}

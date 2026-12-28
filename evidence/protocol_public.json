@@ -1,0 +1,31 @@
+{
+  "phase": "5.5",
+  "package": "phase5_5_anon_repro",
+  "status": "anonymized minimal reconstruction",
+  "post_hoc_note": "Phase 5.5 analyses were conducted after inspecting Phase 5.4 outputs; outcomes are post-hoc audits/sensitivities, not pre-registered.",
+  "statistics": {
+    "rng": "numpy.random.default_rng(42)",
+    "bootstrap_B": 20000,
+    "ci": "95% percentile bootstrap paired cluster",
+    "perm": "exhaustive sign-flip if clusters <= 16 (2^C), else 100000 Monte Carlo +1",
+    "holm": "fixed m=2 family for A primary (H2 perturbed Neural-Alias) and B primary (D8 Neural-LexStrict); historical six-item family not modified",
+    "tolerance_historical": 5e-05,
+    "tolerance_new_unrounded": 1e-08
+  },
+  "anonymization": {
+    "method": "independent os.urandom-backed secure random opaque identifiers per object class; independent secure row shuffles",
+    "mapping": "author package only; no restoration seed published",
+    "orders": "anonymous side stably sorts by new proxy id; author side separately checks historical order"
+  },
+  "references": {
+    "historical_p53": "expected_results.json:historical_p53 (4dp anchors)",
+    "historical_p54": "expected_results.json:historical_p54 (old proxy order reference)",
+    "anonymous_resampled": "expected_results_anonymous_resampled.json (1e-8)",
+    "numeric_diff": "results/numeric_diff.csv"
+  },
+  "licenses": {
+    "synthetic_data": "fictional synthetic software compatibility data; free to use",
+    "anonymized_medical_minimal": "restricted-derived minimal correctness/boolean tables; research verification only; no re-identification",
+    "verify_py": "provided for offline verification; stdlib + NumPy only"
+  }
+}
