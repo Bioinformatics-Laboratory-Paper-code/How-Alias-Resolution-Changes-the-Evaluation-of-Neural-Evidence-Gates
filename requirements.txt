@@ -1,0 +1,7 @@
+# Offline verification (python verify.py --all): Python 3 + NumPy only.
+numpy==2.5.5
+
+# Optional: only for running model inference in code/inference.py.
+# The verification path below does not import or require these packages.
+# torch>=2.4
+# transformers>=4.45
