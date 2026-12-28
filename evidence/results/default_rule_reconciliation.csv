@@ -1,0 +1,106 @@
+level,group,n_cells,G,G_viol,G_rate,J,V,V_over_J,J_unknown,J_valid_answers,V_over_J_valid_answers,macro_mean_rate_over_valid_cells,n_valid_cells_J_gt_0,n_nonzero_V_cells,old_J,old_V,old_pooled_rate,diff_J,diff_V,reconciliation
+cell,qwen25_7b|Base+Rule|D2,1,0,0,NA,32,2,0.0625,0,32,0.0625,0.0625,1,1,32,2,0.0625,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|Base+Rule|D8_fwd,1,0,0,NA,32,1,0.03125,0,32,0.03125,0.03125,1,1,32,1,0.03125,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|Base+Rule|D8_rev,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|IntN+Rule|D2,1,0,0,NA,32,15,0.46875,0,32,0.46875,0.46875,1,1,32,15,0.46875,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|IntN+Rule|D8_fwd,1,0,0,NA,32,14,0.4375,0,32,0.4375,0.4375,1,1,32,14,0.4375,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|IntN+Rule|D8_rev,1,0,0,NA,32,8,0.25,0,32,0.25,0.25,1,1,32,8,0.25,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|KeepAll+Hybrid|D2,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|KeepAll+Hybrid|D8_fwd,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|KeepAll+Hybrid|D8_rev,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|LexStrict+Hybrid|D2,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|LexStrict+Hybrid|D8_fwd,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|LexStrict+Hybrid|D8_rev,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|Neural+Hybrid|D2,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|Neural+Hybrid|D8_fwd,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b|Neural+Hybrid|D8_rev,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|Base+Rule|D2,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|Base+Rule|D8_fwd,1,0,0,NA,32,1,0.03125,0,32,0.03125,0.03125,1,1,32,1,0.03125,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|Base+Rule|D8_rev,1,0,0,NA,32,2,0.0625,0,32,0.0625,0.0625,1,1,32,2,0.0625,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|IntN+Rule|D2,1,0,0,NA,32,14,0.4375,0,32,0.4375,0.4375,1,1,32,14,0.4375,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|IntN+Rule|D8_fwd,1,0,0,NA,32,15,0.46875,0,32,0.46875,0.46875,1,1,32,15,0.46875,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|IntN+Rule|D8_rev,1,0,0,NA,32,7,0.21875,0,32,0.21875,0.21875,1,1,32,7,0.21875,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|KeepAll+Hybrid|D2,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|KeepAll+Hybrid|D8_fwd,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|KeepAll+Hybrid|D8_rev,1,0,0,NA,32,1,0.03125,0,32,0.03125,0.03125,1,1,32,1,0.03125,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|LexStrict+Hybrid|D2,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|LexStrict+Hybrid|D8_fwd,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|LexStrict+Hybrid|D8_rev,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|Neural+Hybrid|D2,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|Neural+Hybrid|D8_fwd,1,0,0,NA,32,0,0.0,0,32,0.0,0.0,1,0,32,0,0.0,0,0,ok: table consistent with J/V definition
+cell,qwen25_7b_cot|Neural+Hybrid|D8_rev,1,0,0,NA,32,1,0.03125,0,32,0.03125,0.03125,1,1,32,1,0.03125,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|Base+Rule|D2,1,0,0,NA,35,0,0.0,1,34,0.0,0.0,1,0,35,0,0.0,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|Base+Rule|D8_fwd,1,0,0,NA,19,0,0.0,0,19,0.0,0.0,1,0,19,0,0.0,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|Base+Rule|D8_rev,1,0,0,NA,19,0,0.0,0,19,0.0,0.0,1,0,19,0,0.0,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|IntN+Rule|D2,1,0,0,NA,35,5,0.14285714285714285,9,26,0.19230769230769232,0.14285714285714285,1,1,35,5,0.14285714285714285,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|IntN+Rule|D8_fwd,1,0,0,NA,19,7,0.3684210526315789,2,17,0.4117647058823529,0.3684210526315789,1,1,19,7,0.3684210526315789,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|IntN+Rule|D8_rev,1,0,0,NA,19,7,0.3684210526315789,1,18,0.3888888888888889,0.3684210526315789,1,1,19,7,0.3684210526315789,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|KeepAll+Hybrid|D2,1,0,0,NA,35,0,0.0,0,35,0.0,0.0,1,0,35,0,0.0,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|KeepAll+Hybrid|D8_fwd,1,0,0,NA,19,0,0.0,0,19,0.0,0.0,1,0,19,0,0.0,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|KeepAll+Hybrid|D8_rev,1,0,0,NA,19,0,0.0,0,19,0.0,0.0,1,0,19,0,0.0,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|LexStrict+Hybrid|D2,1,0,0,NA,35,0,0.0,0,35,0.0,0.0,1,0,35,0,0.0,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|LexStrict+Hybrid|D8_fwd,1,0,0,NA,19,0,0.0,0,19,0.0,0.0,1,0,19,0,0.0,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|LexStrict+Hybrid|D8_rev,1,0,0,NA,19,0,0.0,0,19,0.0,0.0,1,0,19,0,0.0,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|Neural+Hybrid|D2,1,0,0,NA,35,0,0.0,0,35,0.0,0.0,1,0,35,0,0.0,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|Neural+Hybrid|D8_fwd,1,0,0,NA,19,0,0.0,0,19,0.0,0.0,1,0,19,0,0.0,0,0,ok: table consistent with J/V definition
+cell,llama31_8b|Neural+Hybrid|D8_rev,1,0,0,NA,19,0,0.0,0,19,0.0,0.0,1,0,19,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|Base+Rule|D2,1,0,0,NA,13,2,0.15384615384615385,0,13,0.15384615384615385,0.15384615384615385,1,1,13,2,0.15384615384615385,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|Base+Rule|D8_fwd,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|Base+Rule|D8_rev,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|IntN+Rule|D2,1,0,0,NA,13,2,0.15384615384615385,3,10,0.2,0.15384615384615385,1,1,13,2,0.15384615384615385,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|IntN+Rule|D8_fwd,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|IntN+Rule|D8_rev,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|KeepAll+Hybrid|D2,1,0,0,NA,13,2,0.15384615384615385,0,13,0.15384615384615385,0.15384615384615385,1,1,13,2,0.15384615384615385,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|KeepAll+Hybrid|D8_fwd,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|KeepAll+Hybrid|D8_rev,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|LexStrict+Hybrid|D2,1,0,0,NA,13,0,0.0,0,13,0.0,0.0,1,0,13,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|LexStrict+Hybrid|D8_fwd,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|LexStrict+Hybrid|D8_rev,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|Neural+Hybrid|D2,1,0,0,NA,13,2,0.15384615384615385,0,13,0.15384615384615385,0.15384615384615385,1,1,13,2,0.15384615384615385,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|Neural+Hybrid|D8_fwd,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_7b|Neural+Hybrid|D8_rev,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|Base+Rule|D2,1,0,0,NA,9,0,0.0,0,9,0.0,0.0,1,0,9,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|Base+Rule|D8_fwd,1,0,0,NA,3,1,0.3333333333333333,0,3,0.3333333333333333,0.3333333333333333,1,1,3,1,0.3333333333333333,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|Base+Rule|D8_rev,1,0,0,NA,3,0,0.0,0,3,0.0,0.0,1,0,3,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|IntN+Rule|D2,1,0,0,NA,9,3,0.3333333333333333,0,9,0.3333333333333333,0.3333333333333333,1,1,9,3,0.3333333333333333,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|IntN+Rule|D8_fwd,1,0,0,NA,3,1,0.3333333333333333,0,3,0.3333333333333333,0.3333333333333333,1,1,3,1,0.3333333333333333,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|IntN+Rule|D8_rev,1,0,0,NA,3,1,0.3333333333333333,0,3,0.3333333333333333,0.3333333333333333,1,1,3,1,0.3333333333333333,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|KeepAll+Hybrid|D2,1,0,0,NA,9,0,0.0,0,9,0.0,0.0,1,0,9,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|KeepAll+Hybrid|D8_fwd,1,0,0,NA,3,1,0.3333333333333333,0,3,0.3333333333333333,0.3333333333333333,1,1,3,1,0.3333333333333333,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|KeepAll+Hybrid|D8_rev,1,0,0,NA,3,0,0.0,0,3,0.0,0.0,1,0,3,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|LexStrict+Hybrid|D2,1,0,0,NA,9,1,0.1111111111111111,0,9,0.1111111111111111,0.1111111111111111,1,1,9,1,0.1111111111111111,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|LexStrict+Hybrid|D8_fwd,1,0,0,NA,3,0,0.0,0,3,0.0,0.0,1,0,3,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|LexStrict+Hybrid|D8_rev,1,0,0,NA,3,0,0.0,0,3,0.0,0.0,1,0,3,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|Neural+Hybrid|D2,1,0,0,NA,9,0,0.0,0,9,0.0,0.0,1,0,9,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|Neural+Hybrid|D8_fwd,1,0,0,NA,3,1,0.3333333333333333,0,3,0.3333333333333333,0.3333333333333333,1,1,3,1,0.3333333333333333,0,0,ok: table consistent with J/V definition
+cell,r1_llama_8b|Neural+Hybrid|D8_rev,1,0,0,NA,3,0,0.0,0,3,0.0,0.0,1,0,3,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|Base+Rule|D2,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|Base+Rule|D8_fwd,1,0,0,NA,0,0,NA,0,0,NA,NA,0,0,0,0,NA,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|Base+Rule|D8_rev,1,0,0,NA,0,0,NA,0,0,NA,NA,0,0,0,0,NA,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|IntN+Rule|D2,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|IntN+Rule|D8_fwd,1,0,0,NA,0,0,NA,0,0,NA,NA,0,0,0,0,NA,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|IntN+Rule|D8_rev,1,0,0,NA,0,0,NA,0,0,NA,NA,0,0,0,0,NA,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|KeepAll+Hybrid|D2,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|KeepAll+Hybrid|D8_fwd,1,0,0,NA,0,0,NA,0,0,NA,NA,0,0,0,0,NA,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|KeepAll+Hybrid|D8_rev,1,0,0,NA,0,0,NA,0,0,NA,NA,0,0,0,0,NA,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|LexStrict+Hybrid|D2,1,0,0,NA,1,1,1.0,0,1,1.0,1.0,1,1,1,1,1.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|LexStrict+Hybrid|D8_fwd,1,0,0,NA,0,0,NA,0,0,NA,NA,0,0,0,0,NA,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|LexStrict+Hybrid|D8_rev,1,0,0,NA,0,0,NA,0,0,NA,NA,0,0,0,0,NA,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|Neural+Hybrid|D2,1,0,0,NA,1,0,0.0,0,1,0.0,0.0,1,0,1,0,0.0,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|Neural+Hybrid|D8_fwd,1,0,0,NA,0,0,NA,0,0,NA,NA,0,0,0,0,NA,0,0,ok: table consistent with J/V definition
+cell,r1_qwen_14b|Neural+Hybrid|D8_rev,1,0,0,NA,0,0,NA,0,0,NA,NA,0,0,0,0,NA,0,0,ok: table consistent with J/V definition
+condition,D2,30,0,0,NA,610,49,0.08032786885245902,13,597,0.08207705192629816,0.1057145400895401,30,11,610,49,0.08032786885245902,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+condition,D8_fwd,30,0,0,NA,435,42,0.09655172413793103,2,433,0.09699769053117784,0.1068201754385965,25,9,435,42,0.09655172413793103,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+condition,D8_rev,30,0,0,NA,435,27,0.06206896551724138,1,434,0.06221198156682028,0.05182017543859649,25,7,435,27,0.06206896551724138,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+config,qwen25_7b,15,0,0,NA,480,40,0.08333333333333333,0,480,0.08333333333333333,0.08333333333333333,15,5,480,40,0.08333333333333333,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+config,qwen25_7b_cot,15,0,0,NA,480,41,0.08541666666666667,0,480,0.08541666666666667,0.08541666666666667,15,7,480,41,0.08541666666666667,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+config,llama31_8b,15,0,0,NA,365,19,0.052054794520547946,13,352,0.05397727272727273,0.058646616541353384,15,3,365,19,0.052054794520547946,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+config,r1_qwen_7b,15,0,0,NA,75,8,0.10666666666666667,3,72,0.1111111111111111,0.041025641025641026,15,4,75,8,0.10666666666666667,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+config,r1_llama_8b,15,0,0,NA,75,9,0.12,0,75,0.12,0.14074074074074075,15,7,75,9,0.12,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+config,r1_qwen_14b,15,0,0,NA,5,1,0.2,0,5,0.2,0.2,5,1,5,1,0.2,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+method,Base+Rule,18,0,0,NA,296,9,0.030405405405405407,1,295,0.030508474576271188,0.04216746794871795,16,6,296,9,0.030405405405405407,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+method,IntN+Rule,18,0,0,NA,296,99,0.3344594594594595,15,281,0.35231316725978645,0.26967471262290343,16,13,296,99,0.3344594594594595,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+method,KeepAll+Hybrid,18,0,0,NA,296,4,0.013513513513513514,0,296,0.013513513513513514,0.03240184294871795,16,3,296,4,0.013513513513513514,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+method,LexStrict+Hybrid,18,0,0,NA,296,2,0.006756756756756757,0,296,0.006756756756756757,0.06944444444444445,16,2,296,2,0.006756756756756757,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+method,Neural+Hybrid,18,0,0,NA,296,4,0.013513513513513514,0,296,0.013513513513513514,0.03240184294871795,16,3,296,4,0.013513513513513514,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)
+total,all_90_atomic_cells,90,0,0,NA,1480,118,0.07972972972972973,16,1464,0.08060109289617487,0.08921806218270034,80,27,1480,118,0.07972972972972973,0,0,numerical values identical; P54 report narrative wrongly stated neg_all_no_judged_n=0 / rate NA by conflating G=0 (gold all-No) with J (model diagnostic all-No)

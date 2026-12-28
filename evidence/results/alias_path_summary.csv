@@ -1,0 +1,7 @@
+level,category,n_docs,share
+primary_path,changed_term_before_short_alias_of_same_canonical_vid,77,1.0
+strict_same_gene_status,global_unique_only_gene_not_visible_revert,9,0.11688311688311688
+strict_same_gene_status,same_gene_visible_unique_kept,68,0.8831168831168831
+multi_label_source,after_substring_of_norm,4,0.05194805194805195
+multi_label_source,before_substring_of_norm,77,1.0
+multi_label_source,global_unique,77,1.0

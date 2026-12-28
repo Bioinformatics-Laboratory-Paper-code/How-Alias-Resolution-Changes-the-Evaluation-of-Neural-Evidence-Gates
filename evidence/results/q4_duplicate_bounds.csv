@@ -1,0 +1,9 @@
+metric,value
+n_keys,4
+n_affected_rows,5
+n_main_contrast_rows,1
+n_units,1200
+bound_general_pp,0.4166666666666667
+bound_tight_pp,0.08333333333333333
+actual_B_primary_point_pp,-10.75
+hypothetical_worst_flip_point_pp,-10.833333333333334

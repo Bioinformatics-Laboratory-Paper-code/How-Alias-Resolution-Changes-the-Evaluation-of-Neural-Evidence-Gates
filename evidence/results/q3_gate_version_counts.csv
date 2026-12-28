@@ -1,0 +1,28 @@
+metric,value
+n_rows,1512
+n_models,6
+n_parents,126
+n_pairs,756
+mismatch,12
+pred_changed,12
+correct_changed,11
+kept_changed,0
+mixed_gate,0
+mixed_stage2_cache_version,12
+pair_changed_endpoint_rows,18
+pair_changed_unique_pairs,9
+d2_discrete_kept_changed,37
+d2_discrete_pred_changed,21
+d2_discrete_correct_changed,20
+d2_discrete_pair_changed_unique_pairs,15
+d2_discrete_pair_changed_endpoint_rows,30
+c1_discrete_kept_changed,67
+c1_discrete_pred_changed,21
+c1_discrete_correct_changed,21
+c1_discrete_pert_pair_changed,43
+support_size,12810
+missing_no_inference,0
+n_endpoints_per_model,"{""llama31_8b"": 252, ""qwen25_7b"": 252, ""qwen25_7b_cot"": 252, ""r1_llama_8b"": 252, ""r1_qwen_14b"": 252, ""r1_qwen_7b"": 252}"
+mismatch_by_model,"{""llama31_8b"": 1, ""qwen25_7b"": 1, ""qwen25_7b_cot"": 0, ""r1_llama_8b"": 2, ""r1_qwen_14b"": 1, ""r1_qwen_7b"": 7}"
+stage2_cache_counts,"{""derived_from_legacy_stage1x"": 204, ""derived_from_matched_stage1"": 551, ""legacy_ctx_rule_original_pred"": 552, ""new_matched_plain_single_generation"": 1, ""shared_new_matched_base_rule_generation"": 204}"
+tau_by_model,"{""llama31_8b"": 0.7, ""qwen25_7b"": 0.6, ""qwen25_7b_cot"": 0.5, ""r1_llama_8b"": 0.3, ""r1_qwen_14b"": 0.3, ""r1_qwen_7b"": 0.3}"
